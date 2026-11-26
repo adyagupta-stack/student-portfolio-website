@@ -1,11 +1,17 @@
-# ADYA GUPTA
+# Adya Gupta
 
-## My Website Project
+## My Student Portfolio Website
 
-This repository contains my website project.
+A personal portfolio website created as part of an academic assignment, showcasing my profile and work.
 
 **Developer:** Adya Gupta
 
-**GitHub Username:** adyagupta-stack
+**GitHub:** [adyagupta-stack](https://github.com/adyagupta-stack)
 
-**Live Website:**https://adyagupta-stack.github.io/student-portfolio-website/
+**Live Website:** [View Portfolio](https://adyagupta-stack.github.io/student-portfolio-website/)
+
+### Technologies
+- HTML
+- CSS
+- JavaScript
+
